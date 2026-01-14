@@ -1,0 +1,40 @@
+﻿html {
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px;
+    background-image: G:\ASP.NET Projects('/images/your-background-image.jpg');
+    background-size: cover; /* ছবিটি পুরো ব্যাকগ্রাউন্ড ঢেকে দেবে */
+    background-repeat: no-repeat; /* ছবি পুনরাবৃত্তি হবে না */
+    background-attachment: fixed; /* পেজ স্ক্রল হলেও ছবিটি স্থির থাকবে */
+    background-position: center center; /* ছবিটি ব্যাকগ্রাউন্ডের কেন্দ্রে থাকবে */
+}
+
+@media (max-width: 768px) {
+    /* ছোট ডিভাইসের জন্য অতিরিক্ত নিয়ম */
+    body {
+        background-size: auto; /* প্রয়োজনে ছবির আকার স্বয়ংক্রিয়ভাবে পরিবর্তন হবে */
+    }
+    <footer >
+    <p > &copy; 2025 - ECommerce - <a href="#" > Privacy</a > </p >
+    </footer >
+    footer {
+        text-align: center;
+    }
+}
